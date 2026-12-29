@@ -1,0 +1,1045 @@
+{
+ "identity": {
+  "name": [
+   "[Write your full name in English here]",
+   "[اكتب اسمك الكامل بالعربية هنا]"
+  ],
+  "headline": [
+   "Physical Education Teacher | Sports Science Researcher | Sports Technology Enthusiast",
+   "أستاذ التربية البدنية والرياضية | باحث في علوم الرياضة | مهتم بالتكنولوجيا الرياضية"
+  ],
+  "intro": [
+   "Connecting physical education, sports science research and accessible technology.",
+   "أربط بين التربية البدنية والبحث في علوم الرياضة والتكنولوجيا المتاحة."
+  ],
+  "cv": "",
+  "contact": {
+   "email": "",
+   "phone": "",
+   "linkedin": "",
+   "github": "",
+   "orcid": "",
+   "scholar": "",
+   "researchgate": "",
+   "location": ""
+  }
+ },
+ "ui": {
+  "portfolio": [
+   "Portfolio",
+   "الملف الشخصي"
+  ],
+  "research": [
+   "View research",
+   "عرض الأبحاث"
+  ],
+  "projects": [
+   "Explore projects",
+   "استكشاف المشاريع"
+  ],
+  "print": [
+   "Print CV",
+   "طباعة السيرة"
+  ],
+  "cv": [
+   "Download CV",
+   "تحميل السيرة"
+  ],
+  "contact": [
+   "Contact",
+   "التواصل"
+  ],
+  "menu": [
+   "Menu",
+   "القائمة"
+  ],
+  "skip": [
+   "Skip to content",
+   "تخطَّ إلى المحتوى"
+  ],
+  "dark": [
+   "Dark",
+   "داكن"
+  ],
+  "light": [
+   "Light",
+   "فاتح"
+  ],
+  "top": [
+   "Back to top",
+   "العودة للأعلى"
+  ],
+  "all": [
+   "All",
+   "الكل"
+  ],
+  "search": [
+   "Search certificates",
+   "ابحث في الشهادات"
+  ],
+  "none": [
+   "No matching certificates.",
+   "لا توجد شهادات مطابقة."
+  ],
+  "url": [
+   "Open",
+   "فتح"
+  ],
+  "credentialUrl": [
+   "Credential",
+   "الشهادة"
+  ],
+  "verificationUrl": [
+   "Verify",
+   "التحقق"
+  ],
+  "repo": [
+   "Repository",
+   "المستودع"
+  ],
+  "demo": [
+   "Demo",
+   "العرض التجريبي"
+  ],
+  "doi": [
+   "DOI",
+   "DOI"
+  ],
+  "cite": [
+   "Copy citation",
+   "نسخ الاستشهاد"
+  ],
+  "copied": [
+   "Copied",
+   "تم النسخ"
+  ],
+  "location": [
+   "Location",
+   "الموقع"
+  ],
+  "email": [
+   "Email",
+   "البريد الإلكتروني"
+  ],
+  "phone": [
+   "Phone",
+   "الهاتف"
+  ],
+  "linkedin": [
+   "LinkedIn",
+   "LinkedIn"
+  ],
+  "github": [
+   "GitHub",
+   "GitHub"
+  ],
+  "orcid": [
+   "ORCID",
+   "ORCID"
+  ],
+  "scholar": [
+   "Google Scholar",
+   "Google Scholar"
+  ],
+  "researchgate": [
+   "ResearchGate",
+   "ResearchGate"
+  ]
+ },
+ "nav": [
+  [
+   "home",
+   "Home",
+   "الرئيسية"
+  ],
+  [
+   "about",
+   "Profile",
+   "الملف"
+  ],
+  [
+   "education",
+   "Education & experience",
+   "التعليم والخبرة"
+  ],
+  [
+   "research",
+   "Research",
+   "الأبحاث"
+  ],
+  [
+   "projects",
+   "Projects",
+   "المشاريع"
+  ],
+  [
+   "skills",
+   "Skills & certifications",
+   "المهارات والشهادات"
+  ],
+  [
+   "contact",
+   "Contact",
+   "التواصل"
+  ]
+ ],
+ "categories": {
+  "coach": [
+   "Sports coaching",
+   "التدريب الرياضي"
+  ],
+  "sc": [
+   "Strength and conditioning",
+   "القوة والإعداد البدني"
+  ],
+  "analysis": [
+   "Sports analysis",
+   "التحليل الرياضي"
+  ],
+  "ai": [
+   "Artificial intelligence",
+   "الذكاء الاصطناعي"
+  ],
+  "cs": [
+   "Computer science",
+   "علوم الحاسوب"
+  ],
+  "digital": [
+   "Digital skills",
+   "المهارات الرقمية"
+  ],
+  "health": [
+   "Health and nutrition",
+   "الصحة والتغذية"
+  ],
+  "aid": [
+   "First aid",
+   "الإسعافات الأولية"
+  ],
+  "safe": [
+   "Safeguarding",
+   "حماية الرياضيين"
+  ]
+ },
+ "certifications": [
+  {
+   "cat": "sc",
+   "title": "Level 1 Certificate in Strength and Conditioning",
+   "issuer": "IUSCA",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "sc",
+   "title": "High Performance Coach",
+   "issuer": "World Rugby",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "sc",
+   "title": "Introduction to High Performance Coaching",
+   "issuer": "World Rugby, CoachUp",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "sc",
+   "title": "Training for Speed and Power",
+   "issuer": "OpenLearn",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "sc",
+   "title": "Extreme Endurance",
+   "issuer": "OpenLearn",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "sc",
+   "title": "Recovery Strategies",
+   "issuer": "OpenLearn",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "coach",
+   "title": "Volleyball Coach, Level 2",
+   "issuer": "FIVB",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "coach",
+   "title": "Children’s Coach",
+   "issuer": "World Rugby",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "coach",
+   "title": "ITF Coaching High-Performance Players",
+   "issuer": "ITF",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "coach",
+   "title": "ITF Beginner and Intermediate Players (CBI), Physical Conditioning Course",
+   "issuer": "ITF",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "safe",
+   "title": "Safeguarding Essentials",
+   "issuer": "FIFA Guardians",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "analysis",
+   "title": "Sports Analysis Certificate",
+   "issuer": "Metrica Sports",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "ai",
+   "title": "AI Fluency: Framework & Foundations",
+   "issuer": "Anthropic",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "ai",
+   "title": "Introduction to AI",
+   "issuer": "Anthropic",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "cs",
+   "title": "Cloud 101",
+   "issuer": "Anthropic",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "digital",
+   "title": "International Computer Driving Licence (ICDL)",
+   "issuer": "",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "digital",
+   "title": "Technology in Coach Education",
+   "issuer": "FIFA Training Centre",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "health",
+   "title": "SSE 277: The Athlete Gut",
+   "issuer": "ACSM, GSSI",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false,
+   "meta": [
+    [
+     "1.25 accredited hours",
+     "1.25 ساعة معتمدة"
+    ]
+   ]
+  },
+  {
+   "cat": "health",
+   "title": "Nutrition and Health",
+   "issuer": "Edraak",
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "aid",
+   "title": [
+    "First Aid Certificate",
+    "شهادة الإسعافات الأولية"
+   ],
+   "issuer": [
+    "Algerian Civil Protection",
+    "الحماية المدنية الجزائرية"
+   ],
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  },
+  {
+   "cat": "aid",
+   "title": [
+    "First Aid Certificate",
+    "شهادة الإسعافات الأولية"
+   ],
+   "issuer": [
+    "Algerian Red Crescent",
+    "الهلال الأحمر الجزائري"
+   ],
+   "text": "",
+   "date": "",
+   "status": "",
+   "credentialUrl": "",
+   "verificationUrl": "",
+   "credentialId": "",
+   "showId": false
+  }
+ ],
+ "sections": [
+  {
+   "id": "about",
+   "title": [
+    "About me",
+    "نبذة عني"
+   ],
+   "items": [
+    {
+     "text": [
+      "I am a physical education teacher with an academic background in sports science and multidisciplinary interests in sports coaching, strength and conditioning, academic research, human resources management, and digital technologies.",
+      "أستاذ تربية بدنية ورياضية، حاصل على ليسانس في علوم وتقنيات النشاطات البدنية والرياضية، ولدي اهتمامات متعددة التخصصات تشمل التدريب الرياضي، والإعداد البدني، والبحث العلمي، وإدارة الموارد البشرية، والتكنولوجيا الرقمية."
+     ]
+    },
+    {
+     "text": [
+      "My research interests include sports performance, national sports policies, athlete development, and the application of technology in sports. I am particularly interested in accessible, low-cost solutions using artificial intelligence, computer vision, and sports motion analysis.",
+      "تتركز اهتماماتي البحثية حول الأداء الرياضي والسياسات الرياضية الوطنية وتطوير الرياضيين وتطبيق التكنولوجيا في المجال الرياضي. أهتم بتطوير حلول منخفضة التكلفة باستخدام الذكاء الاصطناعي والرؤية الحاسوبية وتحليل الحركة والأداء."
+     ]
+    },
+    {
+     "text": [
+      "I believe in continuous learning, interdisciplinary collaboration, scientific research, and the practical application of knowledge to education and sports development.",
+      "أؤمن بالتعلم المستمر والتكامل بين التخصصات والبحث العلمي والتطبيق العملي للمعارف في تطوير الرياضة والتعليم."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "title": [
+    "Education",
+    "المؤهلات العلمية"
+   ],
+   "items": [
+    {
+     "title": [
+      "Bachelor’s Degree, STAPS",
+      "ليسانس علوم وتقنيات النشاطات البدنية والرياضية"
+     ],
+     "meta": [
+      "Université Abdelhamid Ibn Badis de Mostaganem",
+      [
+       "Ministry of Higher Education and Scientific Research, Algeria",
+       "وزارة التعليم العالي والبحث العلمي، الجزائر"
+      ],
+      "2026"
+     ]
+    },
+    {
+     "title": [
+      "Higher Technician in Human Resources Management (GRH)",
+      "تقني سامٍ في تسيير الموارد البشرية"
+     ],
+     "meta": [
+      "",
+      [
+       "Ministry of Vocational Training and Education, Algeria",
+       "وزارة التكوين والتعليم المهنيين، الجزائر"
+      ],
+      ""
+     ],
+     "status": ""
+    },
+    {
+     "title": [
+      "Technical Mathematics Baccalaureate, Civil Engineering",
+      "بكالوريا تقني رياضي، تخصص هندسة مدنية"
+     ],
+     "meta": [
+      [
+       "Ministry of National Education, Algeria",
+       "وزارة التربية الوطنية، الجزائر"
+      ],
+      [
+       "Grade 13.5/20",
+       "المعدل 13.5/20"
+      ],
+      "2023"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "experience",
+   "title": [
+    "Professional experience",
+    "الخبرة المهنية"
+   ],
+   "items": [
+    {
+     "title": [
+      "Physical Education Teacher",
+      "أستاذ التربية البدنية والرياضية"
+     ],
+     "meta": [
+      "",
+      "",
+      "",
+      ""
+     ],
+     "text": "",
+     "list": []
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": [
+    "Research and publications",
+    "البحوث والمنشورات"
+   ],
+   "items": [
+    {
+     "title": [
+      "National Sports Policies and Their Role in Achieving Olympic Success: A Review of the Models of Kenya, Cuba, and Australia (translated title)",
+      "السياسات الرياضية الوطنية ودورها في تحقيق الإنجاز الأولمبي: مراجعة نماذج كينيا وكوبا وأستراليا"
+     ],
+     "meta": [
+      [
+       "University of Souk Ahras",
+       "جامعة سوق أهراس"
+      ],
+      "ASJP"
+     ],
+     "status": [
+      "Published journal article",
+      "مقال منشور في مجلة أكاديمية"
+     ],
+     "journal": "",
+     "authors": "",
+     "year": "",
+     "date": "",
+     "url": "",
+     "doi": "",
+     "text": "",
+     "list": []
+    },
+    {
+     "title": [
+      "Journal article, University of Batna",
+      "مقال علمي، جامعة باتنة"
+     ],
+     "meta": [
+      [
+       "University of Batna",
+       "جامعة باتنة"
+      ],
+      "ASJP"
+     ],
+     "status": [
+      "Published journal article",
+      "مقال منشور في مجلة أكاديمية"
+     ],
+     "journal": "",
+     "authors": "",
+     "year": "",
+     "date": "",
+     "url": "",
+     "doi": "",
+     "text": "",
+     "list": []
+    },
+    {
+     "title": [
+      "Research interests",
+      "الاهتمامات البحثية"
+     ],
+     "list": [
+      [
+       "Sports performance analysis",
+       "تحليل الأداء الرياضي"
+      ],
+      [
+       "National sports policies",
+       "السياسات الرياضية الوطنية"
+      ],
+      [
+       "Olympic achievement",
+       "الإنجاز الأولمبي"
+      ],
+      [
+       "Talent identification",
+       "انتقاء المواهب"
+      ],
+      [
+       "Long-term athlete development",
+       "التطوير طويل المدى للرياضيين"
+      ],
+      [
+       "Strength and conditioning",
+       "القوة والإعداد البدني"
+      ],
+      [
+       "Sports biomechanics",
+       "الميكانيكا الحيوية الرياضية"
+      ],
+      [
+       "Computer vision in sports",
+       "الرؤية الحاسوبية في الرياضة"
+      ],
+      [
+       "Artificial intelligence in sports",
+       "الذكاء الاصطناعي في الرياضة"
+      ],
+      [
+       "Low-cost sports motion analysis",
+       "التحليل منخفض التكلفة للحركة الرياضية"
+      ],
+      [
+       "Sports tactical analysis",
+       "التحليل التكتيكي الرياضي"
+      ],
+      [
+       "Sports education technology",
+       "تكنولوجيا التعليم الرياضي"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "projects",
+   "title": [
+    "Projects and innovation",
+    "المشاريع والابتكار"
+   ],
+   "items": [
+    {
+     "title": "HARAKA | حركة",
+     "meta": [
+      [
+       "Sports technology",
+       "التكنولوجيا الرياضية"
+      ]
+     ],
+     "status": [
+      "In development",
+      "قيد التطوير"
+     ],
+     "text": [
+      "A low-cost project exploring video analysis, computer vision and digital tools to make movement assessment more accessible. Areas being explored:",
+      "مشروع منخفض التكلفة يستكشف تحليل الفيديو والرؤية الحاسوبية والأدوات الرقمية لتيسير تقييم الحركة. مجالات قيد الاستكشاف:"
+     ],
+     "list": [
+      [
+       "Motion tracking and joint angles",
+       "تتبع الحركة وزوايا المفاصل"
+      ],
+      [
+       "Video and performance analysis",
+       "تحليل الفيديو والأداء"
+      ],
+      [
+       "Educational applications",
+       "تطبيقات تعليمية"
+      ]
+     ],
+     "repo": "",
+     "demo": "",
+     "screenshots": []
+    },
+    {
+     "title": "Master SSABS",
+     "meta": [
+      [
+       "Educational technology",
+       "تكنولوجيا التعليم"
+      ]
+     ],
+     "status": [
+      "In development",
+      "قيد التطوير"
+     ],
+     "text": [
+      "Intended to support structured learning, sports science revision and preparation for master’s examinations.",
+      "يهدف إلى دعم التعلم المنظم ومراجعة علوم الرياضة والتحضير لمسابقات الماستر."
+     ],
+     "list": [],
+     "repo": "",
+     "demo": "",
+     "screenshots": []
+    },
+    {
+     "title": [
+      "Computer Vision for Sports Tactical Analysis",
+      "نموذج الرؤية الحاسوبية للتحليل التكتيكي الرياضي"
+     ],
+     "meta": [
+      [
+       "AI and sports analytics",
+       "الذكاء الاصطناعي وتحليلات الرياضة"
+      ]
+     ],
+     "status": [
+      "Planned, a future concept",
+      "مخطط له، تصور مستقبلي"
+     ],
+     "text": [
+      "Not yet a functional system. Potential research applications:",
+      "ليس نظامًا عاملًا بعد. تطبيقات بحثية محتملة:"
+     ],
+     "list": [
+      [
+       "Player tracking and positioning",
+       "تتبع اللاعبين وتموضعهم"
+      ],
+      [
+       "Tactical patterns and formations",
+       "الأنماط والتشكيلات التكتيكية"
+      ],
+      [
+       "Movement visualisation and video interpretation",
+       "تمثيل الحركة وتفسير الفيديو"
+      ]
+     ],
+     "repo": "",
+     "demo": "",
+     "screenshots": []
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "title": [
+    "Skills and expertise",
+    "المهارات والخبرات"
+   ],
+   "items": [
+    {
+     "title": [
+      "Areas of expertise and study",
+      "مجالات الخبرة والدراسة"
+     ],
+     "list": [
+      [
+       "Physical education and sports science",
+       "التربية البدنية وعلوم الرياضة"
+      ],
+      [
+       "Sports coaching and conditioning",
+       "التدريب والإعداد البدني"
+      ],
+      [
+       "Academic research",
+       "البحث العلمي"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "Management and human resources (academic knowledge)",
+      "التسيير والموارد البشرية (معارف أكاديمية)"
+     ],
+     "list": [
+      [
+       "Human resources management and administration",
+       "تسيير وإدارة الموارد البشرية"
+      ],
+      [
+       "Administrative management",
+       "التسيير الإداري"
+      ],
+      [
+       "Civil engineering organisational and technical knowledge",
+       "معارف تنظيمية وتقنية في الهندسة المدنية"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "Technology skills and learning",
+      "المهارات والتعلم التقني"
+     ],
+     "list": [
+      [
+       "Foundations: C, Python, R, Scratch",
+       "أساسيات: C وPython وR وScratch"
+      ],
+      [
+       "CS50 coursework",
+       "دراسة مقرر CS50"
+      ],
+      [
+       "Kinovea (self-directed learning)",
+       "Kinovea (تعلم ذاتي)"
+      ],
+      [
+       "Infographic design",
+       "تصميم الإنفوغرافيك"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "Technology interests and learning goals",
+      "اهتمامات تقنية وأهداف تعلم"
+     ],
+     "list": [
+      [
+       "Computer vision and markerless motion analysis",
+       "الرؤية الحاسوبية وتحليل الحركة دون واسمات"
+      ],
+      [
+       "Video, tactical and biomechanical analysis",
+       "التحليل بالفيديو والتكتيكي والبيوميكانيكي"
+      ],
+      [
+       "Sports data analytics and AI",
+       "تحليل البيانات الرياضية والذكاء الاصطناعي"
+      ],
+      [
+       "Low-cost technology and educational software",
+       "التكنولوجيا منخفضة التكلفة والبرمجيات التعليمية"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "certifications",
+   "title": [
+    "Certifications and courses",
+    "الشهادات والدورات"
+   ],
+   "certs": true
+  },
+  {
+   "id": "volunteering",
+   "title": [
+    "Volunteering",
+    "العمل التطوعي"
+   ],
+   "items": [
+    {
+     "title": [
+      "Active volunteer, Algerian Red Crescent",
+      "متطوع نشط في الهلال الأحمر الجزائري"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "languages",
+   "title": [
+    "Languages",
+    "اللغات"
+   ],
+   "items": [
+    {
+     "title": [
+      "Arabic: native, C1",
+      "العربية: اللغة الأم، C1"
+     ]
+    },
+    {
+     "title": [
+      "English: B1",
+      "الإنجليزية: B1"
+     ]
+    },
+    {
+     "title": [
+      "French: A2",
+      "الفرنسية: A2"
+     ]
+    },
+    {
+     "title": [
+      "German: A1",
+      "الألمانية: A1"
+     ]
+    },
+    {
+     "text": [
+      "Self-assessed CEFR levels, not certified exam results.",
+      "مستويات مقدّرة ذاتيًا وليست نتائج اختبارات معتمدة."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interests",
+   "title": [
+    "Interests and passions",
+    "الاهتمامات والشغف"
+   ],
+   "items": [
+    {
+     "list": [
+      [
+       "Foreign languages and self-development",
+       "اللغات الأجنبية وتطوير الذات"
+      ],
+      [
+       "Scientific research and sports innovation",
+       "البحث العلمي والابتكار الرياضي"
+      ],
+      [
+       "AI, computer vision and biomechanics",
+       "الذكاء الاصطناعي والرؤية الحاسوبية والميكانيكا الحيوية"
+      ],
+      [
+       "Tactical analysis and educational technology",
+       "التحليل التكتيكي وتكنولوجيا التعليم"
+      ],
+      [
+       "Interdisciplinary collaboration and accessible sports technology",
+       "التعاون متعدد التخصصات والتكنولوجيا الرياضية المتاحة"
+      ],
+      [
+       "Humanitarian volunteering",
+       "التطوع الإنساني"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vision",
+   "title": [
+    "Future vision",
+    "الرؤية المستقبلية"
+   ],
+   "items": [
+    {
+     "text": [
+      "My long-term ambition is to contribute to sports science through academic research, interdisciplinary learning and accessible technological innovation, particularly in computer vision and performance analysis. I aim to keep developing my competencies and pursue advanced research opportunities in sports technology.",
+      "أطمح على المدى الطويل إلى المساهمة في تطوير علوم الرياضة من خلال البحث العلمي والتعلم متعدد التخصصات والابتكار التكنولوجي المتاح، مع اهتمام خاص بالرؤية الحاسوبية وتحليل الأداء الرياضي. أسعى إلى مواصلة تطوير كفاءاتي الأكاديمية والمهنية ومتابعة فرص البحث المتقدم في التكنولوجيا الرياضية."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "additional",
+   "title": [
+    "Additional information",
+    "معلومات إضافية"
+   ],
+   "items": [
+    {
+     "title": [
+      "Driving licence, Algerian Ministry of Interior",
+      "رخصة السياقة، وزارة الداخلية الجزائرية"
+     ]
+    }
+   ]
+  }
+ ]
+}
